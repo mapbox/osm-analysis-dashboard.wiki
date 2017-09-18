@@ -1,1 +1,1 @@
-[Home]("")
+[Home](https://github.com/mapbox/osm-analysis-dashboard/wiki)
