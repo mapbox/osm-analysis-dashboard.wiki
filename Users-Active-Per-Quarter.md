@@ -5,5 +5,5 @@ The number of users active in a given quarter allows for between-quarter compari
 Overtime, this is a decent indicator of the relative growth and maintenance of an editing community because it will smooth out anomalies such as mapathons or disaster mapping.
 
 
-## Calculation
+### Calculation
 This number is calculated from annual historical quarter osm-qa-tile snapshots.
