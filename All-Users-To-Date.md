@@ -4,7 +4,7 @@ The number of editors in a given area may provide the indicators:
 
 1. The size of the local OSM community.
 1. The relative interest in the map (perhaps not from local editors). 
-1. Anomolies for areas of much attention: Disaster Mapping will hugely increase these numbers for specific parts of the map that have experienced a disaster.
+1. Anomalies for areas of much attention: Disaster Mapping will hugely increase these numbers for specific parts of the map that have experienced a disaster.
 
 
 ### Calculation
