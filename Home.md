@@ -1,1 +1,1 @@
-Welcome to the osm-analysis-dashboard wiki!
+This dashboard enables users to explore specific statistics of OpenStreetMap data with regards to the concept of data readiness.
